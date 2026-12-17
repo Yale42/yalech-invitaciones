@@ -1,4 +1,13 @@
 /* Posada de la familia Herrera (ejemplo). Ilustrada con CSS y SVG. Primero celular, luego pantallas grandes. */
+/* Letras de respaldo mientras llegan las del diseño: Arial (o Roboto en Android) con el ancho y el alto de renglón
+   medidos de cada letra. Así los títulos y párrafos no cambian de renglones (ni brinca la página) al llegar la letra.
+   Se calculan con herramientas/respaldo.mjs del repo yalech-web-link-in-bio. */
+@font-face { font-family: "DM Sans Respaldo"; font-weight: 600 1000; size-adjust: 92.5%; ascent-override: 107%; descent-override: 33.5%; line-gap-override: 0%;
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Roboto Bold"), local("Roboto-Bold"), local("Liberation Sans Bold"), local("LiberationSans-Bold"), local("Helvetica Bold"); }
+@font-face { font-family: "DM Sans Respaldo"; font-weight: 1 599; size-adjust: 91.3%; ascent-override: 108.5%; descent-override: 34%; line-gap-override: 0%;
+  src: local("Arial"), local("ArialMT"), local("Roboto"), local("Roboto-Regular"), local("Liberation Sans"), local("LiberationSans"), local("Helvetica"); }
+@font-face { font-family: "Lilita One Respaldo"; font-weight: 1 599; size-adjust: 93.9%; ascent-override: 98%; descent-override: 23.4%; line-gap-override: 0%;
+  src: local("Arial"), local("ArialMT"), local("Roboto"), local("Roboto-Regular"), local("Liberation Sans"), local("LiberationSans"), local("Helvetica"); }
 :root {
   --red: #a3132b;
   --red-2: #7d0d20;
@@ -10,8 +19,8 @@
   --paper: #fffdf8;
   --ink: #2a1214;
   --muted: #74585a;
-  --display: "Lilita One", system-ui, sans-serif;
-  --sans: "DM Sans", system-ui, sans-serif;
+  --display: "Lilita One", "Lilita One Respaldo", system-ui, sans-serif;
+  --sans: "DM Sans", "DM Sans Respaldo", system-ui, sans-serif;
   --bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
